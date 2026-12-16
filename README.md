@@ -16,10 +16,11 @@ Ranchi, India · Open to SDE roles
 
 ### About
 
-- 🔭 Currently an **SDE Intern at UKG**, shipping production code on a multi-tenant recruiting SaaS
+- 🔭 Recently an **SDE Intern at UKG** (Jan–Jul 2026), shipping production code on a multi-tenant recruiting SaaS
 - ⚙️ Previously engineered a **C++ crypto-exchange gateway** at Go Quant — 750+ trading pairs at 0.5ms/message
 - 🛠️ Build systems from specs: a **TLS/ACME certificate service** straight from RFC 8555, and a **multi-agent MCP orchestrator** with 391 tests
-- 🎓 Finishing an **Integrated M.Sc in Mathematics & Computing** at BIT Mesra (2026)
+- 🎓 **Integrated M.Sc in Mathematics & Computing**, BIT Mesra (graduated 2026)
+- 🌱 Contributing to open source: supply-chain security and research software
 - 💬 Ask me about low-latency systems, multi-agent AI, or anything full-stack
 
 <br/>
