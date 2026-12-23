@@ -27,7 +27,7 @@ Ranchi, India · Open to Data &amp; AI Engineer and SDE roles
 
 ### Featured builds
 
-- **[Fleet Data & AI Platform](https://github.com/SvshSingh/fleet-data-ai-platform)** — Streaming and batch telemetry platform for Google Cloud: Pub/Sub, Dataflow (Apache Beam), BigQuery, a fault-prediction model, and plain-English questions answered with checked SQL. `62 tests`
+- **[Fleet Data & AI Platform](https://github.com/SvshSingh/fleet-data-ai-platform)** — Fleet telemetry platform: a streaming pipeline in Apache Beam, a BigQuery warehouse and a BigQuery ML fault model. `1.27M events · 87–99% less data scanned · 62 tests`
 - **[Custodian](https://github.com/SvshSingh/Custodian)** — TLS certificate lifecycle service implementing ACME (RFC 8555) from the spec, with a deterministic X.509 risk engine. `118 tests · 84% coverage`
 - **[MCP-X](https://github.com/SvshSingh/MCP-X)** — Multi-agent orchestrator compiling natural-language goals into a Zod-validated task DAG over capability-scoped MCP specialists. `492 tests · 98.9% coverage`
 - **[AcquisitionIQ](https://github.com/SvshSingh/acquisition-iq)** — Explainable acquisition-fit scorer for search funds, deterministic with no LLM in the scoring path. `236+57 tests · 6 weighted factors`
