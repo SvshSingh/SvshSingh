@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=5EA9FF&center=true&vCenter=true&width=680&lines=Software+Engineer+%E2%80%94+Systems%2C+AI%2C+Full-Stack;Low-latency+C%2B%2B+trading+gateways;TLS%2FACME+certificate+infrastructure;Multi-agent+orchestration+over+MCP" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=5EA9FF&center=true&vCenter=true&width=680&lines=Data+%26+AI+Engineer+%E2%80%94+pipelines%2C+ML%2C+LLM+agents;Low-latency+C%2B%2B+trading+gateways;TLS%2FACME+certificate+infrastructure;Multi-agent+orchestration+over+MCP" alt="Typing SVG" />
 
 ### Sourav Singh
-Ranchi, India · Open to SDE roles
+Ranchi, India · Open to Data &amp; AI Engineer and SDE roles
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-devfolio--khaki.vercel.app-5EA9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://devfolio-khaki.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sourav_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sourav-singh-288930231)
@@ -18,17 +18,18 @@ Ranchi, India · Open to SDE roles
 
 - 🔭 Recently an **SDE Intern at UKG** (Jan–Jul 2026), shipping production code on a multi-tenant recruiting SaaS
 - ⚙️ Previously engineered a **C++ crypto-exchange gateway** at Go Quant — 750+ trading pairs at 0.5ms/message
-- 🛠️ Build systems from specs: a **TLS/ACME certificate service** straight from RFC 8555, and a **multi-agent MCP orchestrator** with 391 tests
+- 🛠️ Build systems from specs: a **TLS/ACME certificate service** straight from RFC 8555, and a **multi-agent MCP orchestrator** with 492 tests
 - 🎓 **Integrated M.Sc in Mathematics & Computing**, BIT Mesra (graduated 2026)
-- 🌱 Contributing to open source: supply-chain security and research software
+- 🌱 Merged open-source PRs in OpenPrinting (C), scikit-hep, OpenCouncil, DREAMS and rocketmq-rust
 - 💬 Ask me about low-latency systems, multi-agent AI, or anything full-stack
 
 <br/>
 
 ### Featured builds
 
+- **[Fleet Data & AI Platform](https://github.com/SvshSingh/fleet-data-ai-platform)** — Streaming and batch telemetry platform for Google Cloud: Pub/Sub, Dataflow (Apache Beam), BigQuery, a fault-prediction model, and plain-English questions answered with checked SQL. `62 tests`
 - **[Custodian](https://github.com/SvshSingh/Custodian)** — TLS certificate lifecycle service implementing ACME (RFC 8555) from the spec, with a deterministic X.509 risk engine. `118 tests · 84% coverage`
-- **[MCP-X](https://github.com/SvshSingh/MCP-X)** — Multi-agent orchestrator compiling natural-language goals into a Zod-validated task DAG over capability-scoped MCP specialists. `391 tests · 98.7% coverage`
+- **[MCP-X](https://github.com/SvshSingh/MCP-X)** — Multi-agent orchestrator compiling natural-language goals into a Zod-validated task DAG over capability-scoped MCP specialists. `492 tests · 98.9% coverage`
 - **[AcquisitionIQ](https://github.com/SvshSingh/acquisition-iq)** — Explainable acquisition-fit scorer for search funds, deterministic with no LLM in the scoring path. `236+57 tests · 6 weighted factors`
 - **[Buildfolio](https://github.com/SvshSingh/Buildfolio)** — Resume → published developer portfolio in one click, on Next.js 16 + Supabase. `12 templates · passwordless auth`
 - **[Wardrobe Wizard](https://github.com/SvshSingh/Wardrobe-Wizard)** — GPT-4o outfit advisor over a client-side virtual closet. `React · IndexedDB`
